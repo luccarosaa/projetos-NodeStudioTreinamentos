@@ -1,0 +1,11 @@
+# Mídias dos exercícios HTML5
+
+Esta pasta usa exemplos livres selecionados para os exercícios de imagem, áudio e vídeo. **Livre não significa sem autoria**: o vídeo exige crédito e preservação da licença na versão convertida. As licenças foram conferidas nas páginas dos arquivos do Wikimedia Commons antes da inclusão.
+
+- **Imagem:** *Blue, red and green parrot*, por Mikhail Vasilyev. [Arquivo e licença CC0](https://commons.wikimedia.org/wiki/File:Blue,_red_and_green_parrot_(Unsplash).jpg). Usada uma miniatura JPEG de 1280 × 853, sem recorte, em `04-imagens/img/papagaio-cc0.jpg`. SHA-256 `b3ddc6d069899453c272a1cf17de444b58d23b8390822b95c2d10d30a6a5af3a`.
+- **Áudio:** *bee-hive-pad-master*, por John Bartmann. [Original e licença CC0](https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg). Convertido de Ogg Vorbis para MP3 a 128 kb/s em `11-audio/ambiente-cc0.mp3`. SHA-256 `e65e206e458544d154446b6fa979247d088b173d7f13863913a8d7cc9ffb2a6b`.
+- **Vídeo:** *Parrot remained trained to dance*, por Chamaemelum. [Original no Commons](https://commons.wikimedia.org/wiki/File:Parrot_remained_trained_to_dance.webm), sob [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Convertido de WebM para MP4/H.264, reduzido a 720 × 1074, sem recorte, em `12-video/papagaio-cc-by-sa.mp4`. Esta conversão permanece sob CC BY-SA 4.0. SHA-256 `ffe77ae9ff5315d26f7a1f35b2ccf5cff0da6d5bb4f0b79f14c4f1ca524ee6ab`. O pôster `12-video/papagaio-poster-cc-by-sa.jpg` foi extraído do vídeo e segue a mesma licença (SHA-256 `2ad24c6a67bf604eb9308be1d515812fa5115706eac5dbcdb70c13f766e0daee`). Legendas em português foram criadas para este exercício e não provêm do vídeo original.
+
+A música comercial usada antes no exercício não acompanha a versão atual. O vídeo `watermarked_preview.mp4` e a faixa baixada sem licença comprovada não foram incluídos: uma prévia com marca d'água não concede licença de publicação. Nenhum vídeo ou faixa requer serviço pago nesta seleção.
+
+O exercício de links usa um símbolo SVG desenhado para a aula. O PDF e o GIF em `17-object` foram criados para demonstrar a incorporação de arquivos, sem recorrer a materiais escolares de terceiros.

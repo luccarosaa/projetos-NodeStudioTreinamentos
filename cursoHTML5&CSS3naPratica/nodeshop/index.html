@@ -3,6 +3,7 @@
 	<head>
 		<title> NodeShop - Loja de informática </title>
 		<meta charset="UTF-8">
+    <link rel="icon" type="image/png" href="../../assets/favicon.png">
 		<link rel="stylesheet" href="css/style.css">
 		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
 		<link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet" type="text/css">
@@ -12,11 +13,12 @@
 			<h1 class="logo">
 				<a href="index.html" title="NodeShop - Loja de informática"><img src="img/logo.png"/> NodeShop - Loja de informática </a>
 			</h1>
-			
-			<form method="post">
+
+			<form method="dialog" autocomplete="off" aria-label="Demonstração sem envio">
 				<input type="text" placeholder="Faça uma busca">
 				<button><i class="fa fa-search fa-lg"></i></button>
-			</form>
+			    <small>Demonstração sem envio de dados.</small>
+            </form>
 		</header>
 		<nav class="menu">
 			<ul>
@@ -26,9 +28,9 @@
 				<li><a href="#"> Contatos </a></li>
 			</ul>
 			<div class="social-icons">
-				<a href="#" class="btn-facebook"><i class="fa fa-facebook fa-lg"></i></a>
-				<a href="#" class="btn-twitter"><i class="fa fa-twitter fa-lg"></i></a>
-				<a href="#" class="btn-google"><i class="fa fa-google fa-lg"></i></a>
+				<a href="#" class="btn-facebook" aria-label="Facebook"><i class="fa fa-facebook fa-lg"></i></a>
+				<a href="#" class="btn-twitter" aria-label="Twitter"><i class="fa fa-twitter fa-lg"></i></a>
+				<a href="#" class="btn-google" aria-label="Google"><i class="fa fa-google fa-lg"></i></a>
 			</div>
 		</nav>
 		<main class="principal">
@@ -43,7 +45,7 @@
 				<h2> Onde estamos </h2>
 				<p> Av. Jucá Leão - Centro Comercial, Itabauna - BA </p>
 				<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3857.5273732609653!2d-39.28670488555338!3d-14.795631003122097!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x739aaf0cc0db597%3A0x9dfa10026b580036!2sAv.%20Juca%20Le%C3%A3o%2C%20Itabuna%20-%20BA!5e0!3m2!1spt-BR!2sbr!4v1664060406967!5m2!1spt-BR!2sbr"></iframe>
-				
+
 				<h2>Contatos</h2>
 					<ul>
 						<li><i class="fa fa-phone fa-lg"></i>(11) 9 8888-777 </li>
@@ -55,11 +57,12 @@
 		<section class="newsletter">
 			<h3> Newsletter </h3>
 			<p> Receba nossas promoções por email </p>
-			<form method="post">
+			<form method="dialog" autocomplete="off" aria-label="Demonstração sem envio">
 				<input type="text" placeholder="Seu nome">
 				<input type="email" placeholder="Seu email">
 				<button> Cadastrar </button>
-			</form>
+			    <small>Demonstração sem envio de dados.</small>
+            </form>
 		</section>
 		<footer class="rodape">
 			<p> © NodeShop - Todos os direitos reservados </p>

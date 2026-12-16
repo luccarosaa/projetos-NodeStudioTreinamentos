@@ -1,4 +1,4 @@
-/***** AULA 01 
+/***** AULA 01
 h1 {color: blue;font-size: 60px;font-family: tahoma;text-align: center;}
 */
 
@@ -10,7 +10,7 @@ p {color:green;font-size:12px;}
 input[type="text"] {width: 200px;background-color: #ccc;height: 35px;border: none;}
 input[type="email"] {width: 200px;background-color: #ccc;height: 35px; border: none;}
 input[type="submit"] {width: 50px;background-color: green;height: 35px;border: none;cursor: pointer;color: #fff;}
-*/ 
+*/
 
 
 /***** AULA 04
@@ -71,7 +71,7 @@ h1{font-family:Arial, Verdana, sans-serif; font-variant:small-caps; font-weight:
 
 @font-face {
 	font-family:alexbrush;
-	src: url(alexbrush-regular-webfont.woff);
+	src: url(../alexbrush-regular-webfont.woff);
 }
 
 p{font-family:alexbrush; font-size:1.2em;}

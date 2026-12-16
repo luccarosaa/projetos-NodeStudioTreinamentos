@@ -1,19 +1,23 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-br">
 
 <head>
 	<title>Formulários - 2</title>
+    <link rel="icon" type="image/png" href="../../../assets/favicon.png">
 	<meta charset="UTF-8">
+    <script src="../../demonstracao.js" defer></script>
 </head>
 
 <body>
-	<form id="form-cadastro" enctype="application/x-www-form-irlencoded" name="formulario-cadastro">
+	<p>Exercício local. Use apenas dados fictícios. Não há cadastro nem envio de email.</p>
+    <form method="dialog" data-demonstracao autocomplete="off" id="form-cadastro">
 		Email:<br>
 		<input type="email" name="email" required>
-		<input type="submit" name="cadastrar" formaction="cadastrar.php" formmethod="GET" value="Cadastrar">
-		<input type="submit" name="enviar-por-email" formtarget="_blank" formaction="enviar-email.php" formmethod="POST" value="Enviar por email" formnovalidate>
-	</form>
-	
+		<input type="submit" name="cadastrar" value="Cadastrar">
+		<input type="submit" name="enviar-por-email" value="Enviar por email" formnovalidate>
+	    <p><output role="status"></output></p>
+    </form>
+
 	Nome:<br>
 	<input type="text" name="nome" form="form-cadastro">
 </body>

@@ -3,11 +3,18 @@
 
 <head>
 	<title>Object</title>
+    <link rel="icon" type="image/png" href="../../../assets/favicon.png">
 	<meta charset="UTF-8">
 </head>
 
 <body>
-	<object width="800" height="640" data="sobre-maconha.pdf"></object>
-	<object width="500" height="600" data="maconha.gif"></object>
+    <h1>Incorporando arquivos com object</h1>
+    <object width="800" height="600" style="max-width:100%" type="application/pdf" data="exemplo.pdf">
+        <a href="exemplo.pdf">Abrir o PDF de exemplo</a>
+    </object>
+    <p>Exemplo de GIF animado:</p>
+    <object style="max-width:100%" type="image/gif" data="exemplo.gif" aria-label="Bola azul que se move de um lado para o outro">
+        <a href="exemplo.gif">Abrir a animação</a>
+    </object>
 </body>
 </html>

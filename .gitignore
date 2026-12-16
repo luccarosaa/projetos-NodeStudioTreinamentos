@@ -1,0 +1,15 @@
+# Arquivos locais e cópias de trabalho
+.DS_Store
+Thumbs.db
+*.sublime-workspace
+*.bak
+*.log
+.env
+.env.*
+*.pem
+*.key
+*.psd
+*.doc
+*.docx
+*.pptx
+AsItWas-HarryStyles.*

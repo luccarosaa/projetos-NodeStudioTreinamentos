@@ -3,24 +3,25 @@
 
 <head>
 	<title>Menu / Menuitem</title>
+    <link rel="icon" type="image/png" href="../../../assets/favicon.png">
 	<meta charset="UTF-8">
-	
+
 	<style>
 		.elemento {width:300px; height:300px; background-color:#ccc;}
 	</style>
 </head>
 
 <body>
-	<h3>Somente suportado no Firefox</h3>
-	
+	<h3>Exemplo histórico: menuitem não é mais suportado nos navegadores modernos.</h3>
+
 	<div class="elemento" contextmenu="meu-menu">
 	</div>
-	
+
 	<menu type="context" id="meu-menu">
 		<menuitem> Atualizar </menuitem>
 		<menu label="Siga-nos">
-			<menuitem icon="img/facebook.png">Facebook</menuitem>
-			<menuitem icon="img/google.png">Google</menuitem>
+			<menuitem>Facebook</menuitem>
+			<menuitem>Google</menuitem>
 		</menu>
 	</menu>
 </body>
